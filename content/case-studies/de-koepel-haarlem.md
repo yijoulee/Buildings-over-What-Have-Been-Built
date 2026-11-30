@@ -88,7 +88,7 @@ sections:
   solutions:
     body: Since March 2022, the Koepel has housed Haarlem's university college, the Filmkoepel cinema, co-working space for start-ups and small businesses, a game museum and an exhibition space. A panopticon built for surveillance has become a public living room for the city. The project shows that a centralized prison type can stay almost intact when the new programme goes into the empty centre and beneath it, rather than into the cells alone. The architects describe the building as nearly energy-neutral, thanks to WKO, heat recovery and the cell ring acting as a thermal buffer.
     images:
-      - src: koepel-street-view-no-car.webp
+      - src: car_removed_facade.webp
         caption: The Koepel seen from the street
         thumbnail: true
         credit: 'Photo: Yijou Lee, 2026'
