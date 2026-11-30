@@ -71,7 +71,7 @@ sections:
     figure: comparison
     caption: Ground-floor plan before and after the transformation
     images:
-      - src: pasted-image-1795995948935.webp
+      - src: 9-rijnboutt-post-utrecht-1.webp
         label: Before
         thumbnail: false
         credit: 'Source: Het Utrechts Archief; published in Het Bouwbedrijf, 1925, no. 9.'
