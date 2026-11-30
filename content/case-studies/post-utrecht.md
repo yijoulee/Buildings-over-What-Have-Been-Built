@@ -49,7 +49,7 @@ sections:
       - **Services without ceilings:** fitting modern installations into a listed interior was the main technical challenge, while suspended ceilings would have lost the generous storey heights.
     images:
       - src: zecc-bibliotheek_utrecht-kh-303_hr.webp
-        caption: Exposed services in the attic without ceiling lining
+        caption: Exposed services between the timber roof trusses, with no ceiling lining
         thumbnail: false
         credit: 'Photo: Kees Hummel'
         source_urls:
