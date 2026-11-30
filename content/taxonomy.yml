@@ -8,7 +8,8 @@ function:
   Religious:         [Church, Temple, Monastery]
   Defensive:         [Defensive Wall, Castle, Arsenal]
   Cultural & Civic:  [Museum, Theatre, Congress Hall, Archaeological Site, Education Facility,
-                      Library, Courthouse, Government Building, Prison, Concert Hall, Hospital]
+                      Library, Courthouse, Government Building, Prison, Concert Hall, Hospital,
+                      Post Office, Cultural Center]
   Residential:       [House, Collective Housing, Hotel]
   Commercial:        [Office Building, Retail, Book Store, Marketplace]
   Others:            [Mixed Use]

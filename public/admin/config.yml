@@ -58,6 +58,8 @@ x-options:
     - { label: 'Cultural & Civic: Prison', value: Prison }
     - { label: 'Cultural & Civic: Concert Hall', value: Concert Hall }
     - { label: 'Cultural & Civic: Hospital', value: Hospital }
+    - { label: 'Cultural & Civic: Post Office', value: Post Office }
+    - { label: 'Cultural & Civic: Cultural Center', value: Cultural Center }
     - { label: 'Residential: House', value: House }
     - { label: 'Residential: Collective Housing', value: Collective Housing }
     - { label: 'Residential: Hotel', value: Hotel }
