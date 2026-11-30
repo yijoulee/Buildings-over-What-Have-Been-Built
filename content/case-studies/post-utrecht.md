@@ -75,6 +75,8 @@ sections:
         label: Before
         thumbnail: false
         credit: 'Source: Het Utrechts Archief; published in Het Bouwbedrijf, 1925, no. 9.'
+        source_urls:
+          - https://hetutrechtsarchief.nl/beeldmateriaal/detail/aaa68457-b753-5734-b190-bbeb6f7054dc/media/38f832f5-0048-65ed-542f-6d1c93f8941f?mode=detail&view=horizontal&q=Hoofdpostkantoor&rows=1&page=58&fq%5B%5D=search_i_periode:%5B19090000%20TO%2020030000%5D
       - src: 9-rijnboutt-post-utrecht.webp
         label: After
         thumbnail: false
