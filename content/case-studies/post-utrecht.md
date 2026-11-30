@@ -33,7 +33,7 @@ sections:
     images:
       - src: img_6503.webp
         caption: Library in the parabolic hall
-        thumbnail: false
+        thumbnail: true
         credit: 'Photo: Yijou Lee, 2022'
       - src: 5-rijnboutt-post-utrecht.webp
         caption: Bookshop in the courtyard wing
