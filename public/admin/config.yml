@@ -80,6 +80,7 @@ x-options:
     - Infill
     - Overlap
     - Explode and Reorganise
+    - Subtract
 
   section_fields: &section_fields
     - name: body

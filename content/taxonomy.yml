@@ -20,7 +20,7 @@ form_organisation: [Linear, Radial, Clustered, Grid, Centralized, Singular]
 
 # ── STRATEGY ──────────────────────────────────────────
 strategy: [Function Follows Form, Disconnect, Horizontal Proliferation,
-           Infill, Overlap, Explode and Reorganise]
+           Infill, Overlap, Explode and Reorganise, Subtract]
 
 # ── OPERATION ─────────────────────────────────────────
 operation: [Additive, Subtractive]

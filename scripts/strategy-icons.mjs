@@ -26,6 +26,7 @@ const DRAWINGS = {
   Infill: 'infill.svg',
   Overlap: 'overlap.svg',
   'Explode and Reorganise': 'exploded-and-reorganization.svg',
+  Subtract: 'subtract.svg',
 };
 
 // The drawings' own label settings, so the outlined names sit where the text did.
