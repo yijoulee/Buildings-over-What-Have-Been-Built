@@ -52,7 +52,7 @@ sections:
     images:
       - src: pasted-image-1794774620638.webp
         caption: Suspended concrete room and walkway
-        thumbnail: false
+        thumbnail: true
         rights: © Hélène Binet
         source_urls:
           - https://archeyes.com/hedmark-museum-by-sverre-fehn-reimagining-time-and-space/
