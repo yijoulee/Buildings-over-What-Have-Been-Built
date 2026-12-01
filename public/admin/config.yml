@@ -62,6 +62,7 @@ x-options:
     - { label: 'Cultural & Civic: Hospital', value: Hospital }
     - { label: 'Cultural & Civic: Post Office', value: Post Office }
     - { label: 'Cultural & Civic: Cultural Center', value: Cultural Center }
+    - { label: 'Cultural & Civic: Park', value: Park }
     - { label: 'Residential: House', value: House }
     - { label: 'Residential: Collective Housing', value: Collective Housing }
     - { label: 'Residential: Hotel', value: Hotel }
