@@ -55,7 +55,7 @@ sections:
     images:
       - src: 036_skygarden_seoul_-ossip.webp
         caption: Cylindrical planters and  nursery along the skywalk
-        thumbnail: false
+        thumbnail: true
         credit: ©Ossip
         source_urls:
           - https://www.mvrdv.com/projects/208/seoullo-7017-skygarden
