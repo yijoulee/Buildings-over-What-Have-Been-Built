@@ -21,14 +21,16 @@ strategy:
 sections:
   introduction:
     body: Starting in the 17th century, Tainan's canals and harbour carried its fishing and maritime trade. By the 1970s, though, the dead-end basin at the tip of the Tainan Canal no longer served shipping and was heavily polluted. A developer won the rights to the site in 1978, filled the basin in and built China Town (中國城) over it, a mixed-use complex by architect Li Tsu-yuan that opened in May 1983. Its Chinese palace idiom used golden hip-and-gable roofs, white walls and bracket sets. The complex occupied two blocks on either side of Jinhua Road. It combined shopping arcade, flats and a cinema tower. In 1993 the widening of Haian Road cut off its pedestrian flows, newer department stores drew shoppers elsewhere, and its dim interior streets came to be seen as unsafe. The building was demolished in 2016.
+    figure: comparison
+    caption: Before and under the demolition of the China Town
     images:
       - src: imgp4349.webp
-        caption: Before the demolition of the China Town
+        label: Before
         thumbnail: false
         source_urls:
           - https://www.pcdvd.com.tw/showthread.php?t=1096782
       - src: s__469098499.webp
-        caption: Under the demolition of the China Town
+        label: Under
         thumbnail: false
         source_urls:
           - https://web.hocom.tw/h/servicedetail?key=557767728096&set=7&cont=383862
