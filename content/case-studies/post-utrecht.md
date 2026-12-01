@@ -10,7 +10,7 @@ country: Netherlands
 coordinates:
   - 52.09318275214974
   - 5.118164349000206
-original_function: Government Building
+original_function: Post Office
 original_form_geometry: Rectangular
 original_form_organisation: Centralized
 new_function: Library
