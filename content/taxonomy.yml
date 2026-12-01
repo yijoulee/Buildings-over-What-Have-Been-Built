@@ -3,7 +3,7 @@
 # Categories enable the transition analysis: Industry → Culture, etc.
 
 function:
-  Transport:         [Train Station, Cruise Terminal]
+  Transport:         [Train Station, Cruise Terminal, Highway, Pedway]
   Industry & Energy: [Power Station, Gasometer, Fuel Depot, Warehouse, Factory]
   Religious:         [Church, Temple, Monastery]
   Defensive:         [Defensive Wall, Castle, Arsenal]

@@ -36,6 +36,8 @@ x-options:
   function: &function_options
     - { label: 'Transport: Train Station', value: Train Station }
     - { label: 'Transport: Cruise Terminal', value: Cruise Terminal }
+    - { label: 'Transport: Highway', value: Highway }
+    - { label: 'Transport: Pedway', value: Pedway }
     - { label: 'Industry & Energy: Power Station', value: Power Station }
     - { label: 'Industry & Energy: Gasometer', value: Gasometer }
     - { label: 'Industry & Energy: Fuel Depot', value: Fuel Depot }
