@@ -13,7 +13,7 @@ coordinates:
 original_function: Mixed Use
 original_form_geometry: Rectangular
 original_form_organisation: Centralized
-new_function: Pedway
+new_function: Park
 new_form_geometry: Rectangular
 new_form_organisation: Linear
 strategy:
